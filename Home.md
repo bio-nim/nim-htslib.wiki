@@ -13,7 +13,7 @@ Assuming you have **nim** but not **htslib**:
 
 	make submodule
 	make build-htslib
-        make test
+make test
 	make
 
 To try your own input:
