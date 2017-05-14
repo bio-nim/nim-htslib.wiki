@@ -11,10 +11,10 @@ See [[Requirements]] for more details.
 ## Run example
 Assuming you have **nim** but not **htslib**:
 
-	make submodule
-	make build-htslib
-make test
-	make
+    make submodule
+    make build-htslib
+    make test
+    make
 
 To try your own input:
 
