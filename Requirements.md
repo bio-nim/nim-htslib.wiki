@@ -19,3 +19,21 @@ In theory, we can build our Nim code against a more recent
 version of htslib, since the older parts are usually not
 modified. We do not yet support compile-time modifications
 like `BAM_NO_ID`, so there could be some minor problems to work out.
+
+## Components
+(These were required to create the Nim files, but in theory in
+headers could be used to *build* **nim-htslib**.)
+
+**pbbam** uses the following htslib headers:
+```c
+#include <htslib/bgzf.h>
+#include <htslib/faidx.h>
+#include <htslib/hfile.h>
+#include <htslib/hts.h>
+#include <htslib/kstring.h>
+#include <htslib/sam.h>
+#include <htslib/vcf.h>
+```
+We have run **c2nim** on those, but our wrappers still need some work.
+Note that some CPP macros have become templates, and some
+static-inline functions have been translated into Nim procedures.
