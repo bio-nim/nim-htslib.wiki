@@ -17,6 +17,8 @@ See [[Requirements]] and [[Installation]] for more details.
   * https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers
   * https://learnxinyminutes.com/docs/nim/
   * https://nim-by-example.github.io/getting_started/
+  * https://nim-lang.org/docs/tut1.html
+* Resources
   * https://forum.nim-lang.org/
   * https://rosettacode.org/wiki/Category:Nim
   * https://nim-lang.org/docs/nep1.html (Style Guide)
